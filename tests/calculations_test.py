@@ -68,3 +68,19 @@ def test_get_nth_fibonacci_ten():
 
     # Assert
     assert result == 55
+
+
+def test_area_of_circle_negative_radius():
+    """Reject a negative radius."""
+    radius = -1
+
+    with pytest.raises(ValueError):
+        area_of_circle(radius)
+
+
+def test_get_nth_fibonacci_negative():
+    """Reject a negative Fibonacci index."""
+    n = -1
+
+    with pytest.raises(ValueError):
+        get_nth_fibonacci(n)
